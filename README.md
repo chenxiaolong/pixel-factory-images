@@ -52,6 +52,14 @@ To include generic (non-device-specific) GSI images in the results:
 uv run pixel-factory-images.py -d "${codename}" -g
 ```
 
+## Contributing
+
+([AI policy](https://github.com/chenxiaolong/chenxiaolong/blob/master/AI_POLICY.md))
+
+Bug fix pull requests are welcome and much appreciated!
+
+If you are interested in implementing a new feature and would like to see it included in pixel-factory-images, please open an issue to discuss it first.
+
 ## License
 
 pixel-factory-images is licensed under GPL-3.0-only. Please see [`LICENSE`](./LICENSE) for the full license text.
